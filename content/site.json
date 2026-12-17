@@ -1,0 +1,552 @@
+{
+  "site": {
+    "candidateName": "[CANDIDATE NAME]",
+    "shortName": "[SHORT NAME]",
+    "slogan": "[SLOGAN]",
+    "partyName": "Sierra Leone People's Party",
+    "partyShort": "SLPP",
+    "description": "[CANDIDATE NAME], SLPP. [SLOGAN]. Read the vision, follow the latest news and get involved.",
+    "campaignCommitteeName": "[CAMPAIGN COMMITTEE NAME]",
+    "lang": "en",
+    "ogLocale": "en_GB"
+  },
+
+  "meta": {
+    "titleTemplate": "%s | [CANDIDATE NAME]",
+    "defaultTitle": "[CANDIDATE NAME] | [SLOGAN]",
+    "ogImageAlt": "[CANDIDATE NAME] campaign: [SLOGAN]"
+  },
+
+  "contact": {
+    "phone": "+23276000000",
+    "phoneDisplay": "+232 76 000 000 [REPLACE]",
+    "whatsappNumber": "23276000000",
+    "whatsappMessage": "Hello, I would like to know more about the campaign.",
+    "email": "info@example.sl",
+    "addressLines": ["[CAMPAIGN OFFICE ADDRESS LINE 1]", "[STREET / AREA]", "Freetown, Sierra Leone"],
+    "officeHours": "Monday to Saturday, [OPENING TIME] to [CLOSING TIME]"
+  },
+
+  "social": [
+    { "platform": "facebook", "label": "Facebook", "href": "https://www.facebook.com/" },
+    { "platform": "x", "label": "X (Twitter)", "href": "https://x.com/" },
+    { "platform": "instagram", "label": "Instagram", "href": "https://www.instagram.com/" },
+    { "platform": "youtube", "label": "YouTube", "href": "https://www.youtube.com/" },
+    { "platform": "tiktok", "label": "TikTok", "href": "https://www.tiktok.com/" }
+  ],
+
+  "nav": [
+    { "label": "Home", "href": "/", "phases": ["flagbearer", "general", "unity"] },
+    { "label": "About", "href": "/about", "phases": ["flagbearer", "general", "unity"] },
+    { "label": "Vision", "href": "/vision", "phases": ["flagbearer", "general", "unity"] },
+    { "label": "For Delegates", "href": "/delegates", "phases": ["flagbearer"] },
+    { "label": "Campaign", "href": "/campaign", "phases": ["general"] },
+    { "label": "Endorsements", "href": "/endorsements", "phases": ["flagbearer", "general"] },
+    { "label": "News", "href": "/news", "phases": ["flagbearer", "general", "unity"] },
+    { "label": "Gallery", "href": "/gallery", "phases": ["flagbearer", "general", "unity"] },
+    { "label": "Contact", "href": "/contact", "phases": ["flagbearer", "general", "unity"] }
+  ],
+
+  "ui": {
+    "skipToContent": "Skip to main content",
+    "mainNavLabel": "Main menu",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "whatsappLabel": "Chat with the campaign on WhatsApp",
+    "whatsappShort": "WhatsApp",
+    "readMore": "Read more",
+    "allNews": "All news",
+    "backToNews": "Back to news",
+    "publishedOn": "Published",
+    "shareTitle": "Share this story",
+    "shareWhatsapp": "Share on WhatsApp",
+    "shareFacebook": "Share on Facebook",
+    "shareX": "Share on X",
+    "copyLink": "Copy link",
+    "linkCopied": "Link copied",
+    "playVideo": "Play video",
+    "videoComingSoon": "Video coming soon",
+    "filterByDistrict": "Filter by district",
+    "allDistricts": "All districts",
+    "noEvents": "No upcoming events in this district yet. Check back soon.",
+    "opensInNewTab": "(opens in a new tab)",
+    "placeholderNotice": "Placeholder content. Replace before launch."
+  },
+
+  "footer": {
+    "tagline": "[SLOGAN]",
+    "contactTitle": "Contact",
+    "followTitle": "Follow",
+    "linksTitle": "Explore",
+    "privacyLabel": "Privacy policy",
+    "copyright": "© 2026 [CAMPAIGN COMMITTEE NAME]. All rights reserved."
+  },
+
+  "home": {
+    "byPhase": {
+      "flagbearer": {
+        "hero": {
+          "eyebrow": "SLPP Flagbearer Aspirant",
+          "headline": "[SLOGAN]",
+          "subheadline": "[CANDIDATE NAME] is seeking the SLPP nomination to lead our party into the next general election. [ADD ONE-SENTENCE MESSAGE TO DELEGATES.]",
+          "primaryCta": { "label": "For Delegates", "href": "/delegates" },
+          "secondaryCta": { "label": "Read the vision", "href": "/vision" },
+          "image": {
+            "src": "/images/placeholder-portrait.svg",
+            "alt": "Placeholder: portrait of [CANDIDATE NAME]",
+            "width": 800,
+            "height": 1000
+          }
+        },
+        "sections": ["video", "priorities", "delegates", "news", "cta"],
+        "cta": {
+          "title": "Stand with [SHORT NAME]",
+          "body": "Join supporters in every district who want a strong, united SLPP. Contact the campaign to receive updates and help.",
+          "button": { "label": "Contact us", "href": "/contact" }
+        }
+      },
+      "general": {
+        "hero": {
+          "eyebrow": "SLPP Presidential Candidate",
+          "headline": "[SLOGAN]",
+          "subheadline": "[CANDIDATE NAME] is the SLPP candidate for President of Sierra Leone. [ADD ONE-SENTENCE MESSAGE TO VOTERS.]",
+          "primaryCta": { "label": "Contact the campaign", "href": "/contact" },
+          "secondaryCta": { "label": "Find an event", "href": "/campaign/events" },
+          "image": {
+            "src": "/images/placeholder-portrait.svg",
+            "alt": "Placeholder: portrait of [CANDIDATE NAME]",
+            "width": 800,
+            "height": 1000
+          }
+        },
+        "sections": ["video", "priorities", "campaign", "news", "cta"],
+        "cta": {
+          "title": "Join the campaign",
+          "body": "Volunteers in every district, and in the diaspora, are how we win. Get in touch and we will connect you with your district coordinator.",
+          "button": { "label": "Contact us", "href": "/contact" }
+        }
+      },
+      "unity": {
+        "hero": {
+          "eyebrow": "One party. One Sierra Leone.",
+          "headline": "United behind our flagbearer",
+          "subheadline": "[CANDIDATE NAME] congratulates [PARTY WINNER NAME] and calls on all supporters to stand together for the SLPP. [ADD APPROVED WORDING.]",
+          "primaryCta": { "label": "Contact us", "href": "/contact" },
+          "secondaryCta": { "label": "Contact us", "href": "/contact" },
+          "image": {
+            "src": "/images/placeholder-wide.svg",
+            "alt": "Placeholder: SLPP supporters gathered together",
+            "width": 1200,
+            "height": 675
+          }
+        },
+        "sections": ["unity", "news", "cta"],
+        "cta": {
+          "title": "Keep working for the party",
+          "body": "Stay connected. Contact the campaign for updates and to help the SLPP in your district.",
+          "button": { "label": "Contact us", "href": "/contact" }
+        }
+      }
+    },
+    "video": {
+      "title": "A message from [CANDIDATE NAME]",
+      "description": "[ADD ONE-LINE DESCRIPTION OF THE VIDEO.] The video only loads when you tap play, to save your data.",
+      "youtubeId": "",
+      "poster": {
+        "src": "/images/placeholder-wide.svg",
+        "alt": "Placeholder: still from the campaign video",
+        "width": 1200,
+        "height": 675
+      }
+    },
+    "prioritiesTitle": "Our priorities",
+    "prioritiesIntro": "[ADD ONE-SENTENCE INTRODUCTION TO THE PRIORITIES.]",
+    "prioritiesLink": { "label": "See the full vision", "href": "/vision" },
+    "newsTitle": "Latest news",
+    "delegatesTeaser": {
+      "title": "A message to SLPP delegates",
+      "body": "[ADD SHORT MESSAGE TO DELEGATES: why this choice matters for the party.]",
+      "cta": { "label": "Why I'm the right flagbearer", "href": "/delegates" }
+    },
+    "campaignTeaser": {
+      "title": "The campaign near you",
+      "body": "Find rallies and meetings in your district, check how to vote, and contact your local coordinator.",
+      "links": [
+        { "label": "Events", "href": "/campaign/events" },
+        { "label": "Voter information", "href": "/campaign/voter-info" },
+        { "label": "District coordinators", "href": "/campaign/volunteer-coordinators" }
+      ]
+    },
+    "unity": {
+      "title": "A message of unity",
+      "body": [
+        "[ADD THE CANDIDATE'S OWN, APPROVED MESSAGE CONGRATULATING THE PARTY'S FLAGBEARER.]",
+        "[ADD A CALL TO SUPPORTERS TO WORK TOGETHER FOR THE SLPP IN THE GENERAL ELECTION.]"
+      ],
+      "winnerName": "[PARTY WINNER NAME]"
+    }
+  },
+
+  "priorities": [
+    {
+      "id": "priority-1",
+      "title": "[PRIORITY 1]",
+      "summary": "[ONE-SENTENCE SUMMARY OF PRIORITY 1 AND WHO IT HELPS.]",
+      "details": [
+        "[ADD THE PROBLEM THIS PRIORITY ADDRESSES.]",
+        "[ADD 2–3 CONCRETE COMMITMENTS.]",
+        "[ADD HOW PROGRESS WILL BE MEASURED.]"
+      ]
+    },
+    {
+      "id": "priority-2",
+      "title": "[PRIORITY 2]",
+      "summary": "[ONE-SENTENCE SUMMARY OF PRIORITY 2 AND WHO IT HELPS.]",
+      "details": [
+        "[ADD THE PROBLEM THIS PRIORITY ADDRESSES.]",
+        "[ADD 2–3 CONCRETE COMMITMENTS.]",
+        "[ADD HOW PROGRESS WILL BE MEASURED.]"
+      ]
+    },
+    {
+      "id": "priority-3",
+      "title": "[PRIORITY 3]",
+      "summary": "[ONE-SENTENCE SUMMARY OF PRIORITY 3 AND WHO IT HELPS.]",
+      "details": [
+        "[ADD THE PROBLEM THIS PRIORITY ADDRESSES.]",
+        "[ADD 2–3 CONCRETE COMMITMENTS.]",
+        "[ADD HOW PROGRESS WILL BE MEASURED.]"
+      ]
+    },
+    {
+      "id": "priority-4",
+      "title": "[PRIORITY 4]",
+      "summary": "[ONE-SENTENCE SUMMARY OF PRIORITY 4 AND WHO IT HELPS.]",
+      "details": [
+        "[ADD THE PROBLEM THIS PRIORITY ADDRESSES.]",
+        "[ADD 2–3 CONCRETE COMMITMENTS.]",
+        "[ADD HOW PROGRESS WILL BE MEASURED.]"
+      ]
+    }
+  ],
+
+  "about": {
+    "title": "About",
+    "intro": "[ADD ONE-SENTENCE INTRODUCTION: who the candidate is and where they are from.]",
+    "photo": {
+      "src": "/images/placeholder-portrait.svg",
+      "alt": "Placeholder: portrait of [CANDIDATE NAME]",
+      "width": 800,
+      "height": 1000
+    },
+    "bioTitle": "Biography",
+    "bio": [
+      "[ADD EARLY LIFE: hometown, district, family background.]",
+      "[ADD EDUCATION.]",
+      "[ADD CAREER AND PROFESSIONAL EXPERIENCE.]",
+      "[ADD WHY THE CANDIDATE IS RUNNING.]"
+    ],
+    "serviceTitle": "Party service and track record",
+    "timeline": [
+      { "period": "[YEAR]", "title": "[ADD ROLE OR MILESTONE]", "description": "[ADD ACHIEVEMENT]" },
+      { "period": "[YEAR]", "title": "[ADD ROLE OR MILESTONE]", "description": "[ADD ACHIEVEMENT]" },
+      { "period": "[YEAR]", "title": "[ADD ROLE OR MILESTONE]", "description": "[ADD ACHIEVEMENT]" },
+      { "period": "[YEAR]–present", "title": "[ADD CURRENT ROLE]", "description": "[ADD ACHIEVEMENT]" }
+    ],
+    "bioPdf": { "label": "Download full biography", "href": "/docs/bio.pdf", "note": "PDF, placeholder" }
+  },
+
+  "vision": {
+    "title": "The vision",
+    "intro": "[ADD ONE-PARAGRAPH SUMMARY OF THE VISION FOR SIERRA LEONE.]",
+    "downloadsTitle": "Downloads",
+    "summaryPdf": { "label": "One-page summary", "href": "/docs/vision-summary.pdf", "note": "PDF, placeholder" },
+    "manifestoPdf": { "label": "Full manifesto", "href": "/docs/manifesto.pdf", "note": "PDF, placeholder" }
+  },
+
+  "endorsements": {
+    "title": "Endorsements",
+    "intro": "Voices from across the party and the country. [ONLY PUBLISH ENDORSEMENTS WITH WRITTEN PERMISSION.]",
+    "groups": [
+      { "id": "elders", "label": "Party elders" },
+      { "id": "chiefs", "label": "Paramount chiefs and traditional leaders" },
+      { "id": "women", "label": "Women leaders" },
+      { "id": "youth", "label": "Youth leaders" }
+    ],
+    "items": [
+      { "name": "[ELDER NAME]", "role": "[PARTY ROLE]", "location": "[DISTRICT]", "group": "elders", "quote": "[ADD APPROVED QUOTE]" },
+      { "name": "[ELDER NAME]", "role": "[PARTY ROLE]", "location": "[DISTRICT]", "group": "elders", "quote": "[ADD APPROVED QUOTE]" },
+      { "name": "[CHIEF NAME]", "role": "Paramount Chief, [CHIEFDOM]", "location": "[DISTRICT]", "group": "chiefs", "quote": "[ADD APPROVED QUOTE]" },
+      { "name": "[WOMEN'S LEADER NAME]", "role": "[ROLE]", "location": "[DISTRICT]", "group": "women", "quote": "[ADD APPROVED QUOTE]" },
+      { "name": "[WOMEN'S LEADER NAME]", "role": "[ROLE]", "location": "[DISTRICT]", "group": "women", "quote": "[ADD APPROVED QUOTE]" },
+      { "name": "[YOUTH LEADER NAME]", "role": "[ROLE]", "location": "[DISTRICT]", "group": "youth", "quote": "[ADD APPROVED QUOTE]" }
+    ]
+  },
+
+  "news": {
+    "title": "News",
+    "intro": "Campaign updates, statements and stories from the districts.",
+    "items": [
+      {
+        "slug": "campaign-launch",
+        "title": "[CANDIDATE NAME] presents vision to party members",
+        "date": "2026-11-20",
+        "excerpt": "[ADD ONE-SENTENCE SUMMARY OF THE STORY.]",
+        "body": [
+          "[ADD OPENING PARAGRAPH: who, what, where, when.]",
+          "[ADD DETAILS AND ANY APPROVED QUOTES.]",
+          "[ADD WHAT HAPPENS NEXT.]"
+        ],
+        "image": {
+          "src": "/images/placeholder-wide.svg",
+          "alt": "Placeholder: [DESCRIBE THE PHOTO]",
+          "width": 1200,
+          "height": 675
+        }
+      },
+      {
+        "slug": "listening-tour-district",
+        "title": "Listening tour visits [DISTRICT]",
+        "date": "2026-11-12",
+        "excerpt": "[ADD ONE-SENTENCE SUMMARY OF THE STORY.]",
+        "body": [
+          "[ADD OPENING PARAGRAPH: who, what, where, when.]",
+          "[ADD WHAT PEOPLE RAISED AND HOW THE CAMPAIGN RESPONDED.]"
+        ],
+        "image": {
+          "src": "/images/placeholder-wide.svg",
+          "alt": "Placeholder: [DESCRIBE THE PHOTO]",
+          "width": 1200,
+          "height": 675
+        }
+      },
+      {
+        "slug": "meeting-womens-leaders",
+        "title": "Meeting with women leaders in [DISTRICT]",
+        "date": "2026-11-05",
+        "excerpt": "[ADD ONE-SENTENCE SUMMARY OF THE STORY.]",
+        "body": [
+          "[ADD OPENING PARAGRAPH: who, what, where, when.]",
+          "[ADD DETAILS AND ANY APPROVED QUOTES.]"
+        ],
+        "image": {
+          "src": "/images/placeholder-wide.svg",
+          "alt": "Placeholder: [DESCRIBE THE PHOTO]",
+          "width": 1200,
+          "height": 675
+        }
+      }
+    ]
+  },
+
+  "gallery": {
+    "title": "Gallery",
+    "intro": "Photos and videos from the campaign trail. Videos only load when you tap play.",
+    "photosTitle": "Photos",
+    "videosTitle": "Videos",
+    "photos": [
+      { "src": "/images/placeholder-wide.svg", "alt": "Placeholder: [DESCRIBE PHOTO 1]", "width": 1200, "height": 675, "caption": "[CAPTION, PLACE, DATE]" },
+      { "src": "/images/placeholder-wide.svg", "alt": "Placeholder: [DESCRIBE PHOTO 2]", "width": 1200, "height": 675, "caption": "[CAPTION, PLACE, DATE]" },
+      { "src": "/images/placeholder-wide.svg", "alt": "Placeholder: [DESCRIBE PHOTO 3]", "width": 1200, "height": 675, "caption": "[CAPTION, PLACE, DATE]" },
+      { "src": "/images/placeholder-wide.svg", "alt": "Placeholder: [DESCRIBE PHOTO 4]", "width": 1200, "height": 675, "caption": "[CAPTION, PLACE, DATE]" },
+      { "src": "/images/placeholder-wide.svg", "alt": "Placeholder: [DESCRIBE PHOTO 5]", "width": 1200, "height": 675, "caption": "[CAPTION, PLACE, DATE]" },
+      { "src": "/images/placeholder-wide.svg", "alt": "Placeholder: [DESCRIBE PHOTO 6]", "width": 1200, "height": 675, "caption": "[CAPTION, PLACE, DATE]" }
+    ],
+    "videos": [
+      {
+        "title": "[VIDEO TITLE 1]",
+        "youtubeId": "",
+        "poster": { "src": "/images/placeholder-wide.svg", "alt": "Placeholder: still from [VIDEO TITLE 1]", "width": 1200, "height": 675 }
+      },
+      {
+        "title": "[VIDEO TITLE 2]",
+        "youtubeId": "",
+        "poster": { "src": "/images/placeholder-wide.svg", "alt": "Placeholder: still from [VIDEO TITLE 2]", "width": 1200, "height": 675 }
+      }
+    ]
+  },
+
+  "getInvolved": {
+    "title": "Get involved",
+    "intro": "Every district counts. Sign up as a supporter to receive updates, or as a volunteer to help on the ground.",
+    "ways": [
+      { "title": "Supporter", "body": "Receive campaign updates by phone or WhatsApp and share them with family and friends." },
+      { "title": "Volunteer", "body": "Help organise meetings, share information and mobilise in your ward and district." },
+      { "title": "Diaspora", "body": "Living abroad? Sign up and choose \"Outside Sierra Leone\" to join the diaspora network." }
+    ],
+    "formTitle": "Sign up"
+  },
+
+  "contactPage": {
+    "title": "Contact",
+    "intro": "Questions, invitations or media requests? Get in touch with the campaign team.",
+    "officeTitle": "Campaign office",
+    "formTitle": "Send a message",
+    "whatsappCta": "Chat on WhatsApp"
+  },
+
+  "forms": {
+    "honeypotLabel": "Leave this field empty",
+    "requiredMark": "(required)",
+    "sending": "Sending…",
+    "networkError": "We could not reach the server. Check your connection and try again.",
+    "genericError": "Something went wrong. Please try again.",
+    "fields": {
+      "name": { "label": "Full name" },
+      "phone": { "label": "Phone number", "hint": "For example 076 123 456, or +44 7700 900123 if abroad." },
+      "email": { "label": "Email (optional)" },
+      "district": { "label": "District", "placeholder": "Choose your district" },
+      "interest": { "label": "I want to" },
+      "message": { "label": "Message" }
+    },
+    "interestOptions": { "supporter": "Receive updates as a supporter", "volunteer": "Volunteer with the campaign" },
+    "districtOutsideSL": "Outside Sierra Leone (diaspora)",
+    "signup": {
+      "consentLabel": "I agree that the campaign may store my details and contact me by phone, SMS or WhatsApp about campaign activities. I can withdraw at any time. See the privacy policy.",
+      "submit": "Sign up",
+      "successTitle": "Thank you for signing up!",
+      "successBody": "The campaign team will be in touch soon."
+    },
+    "contact": {
+      "consentLabel": "I agree that the campaign may store my details to reply to my message. See the privacy policy.",
+      "submit": "Send message",
+      "successTitle": "Message sent",
+      "successBody": "Thank you. We will reply as soon as we can."
+    },
+    "errors": {
+      "required": "This field is required.",
+      "nameInvalid": "Please enter your name (2 to 100 characters).",
+      "phoneInvalid": "Please enter a valid phone number, e.g. 076 123 456 or +232 76 123 456.",
+      "emailInvalid": "Please enter a valid email address.",
+      "districtInvalid": "Please choose your district.",
+      "interestInvalid": "Please choose an option.",
+      "messageTooShort": "Please write a little more (at least 10 characters).",
+      "messageTooLong": "Please keep your message under 2000 characters.",
+      "consentRequired": "Please tick the box to give your consent.",
+      "badRequest": "Please check the form and try again."
+    }
+  },
+
+  "delegates": {
+    "title": "For SLPP delegates",
+    "intro": "[ADD ONE-PARAGRAPH MESSAGE TO DELEGATES, EXECUTIVES AND REGIONAL AND DISTRICT LEADERS.]",
+    "whyTitle": "Why I'm the right flagbearer",
+    "whyStatement": [
+      "[ADD THE CANDIDATE'S OWN STATEMENT, IN THEIR WORDS. PARAGRAPH 1: commitment to the party.]",
+      "[PARAGRAPH 2: record of service. Refer to verifiable roles only.]",
+      "[PARAGRAPH 3: why this candidate can win the general election.]"
+    ],
+    "regionsTitle": "Across every region and district",
+    "regionsIntro": "[ADD HOW THE CAMPAIGN IS ORGANISED ACROSS THE REGIONS.]",
+    "regionNotes": {
+      "eastern": "[ADD MESSAGE FOR DELEGATES IN THE EASTERN PROVINCE.]",
+      "northern": "[ADD MESSAGE FOR DELEGATES IN THE NORTHERN PROVINCE.]",
+      "north-west": "[ADD MESSAGE FOR DELEGATES IN THE NORTH WEST PROVINCE.]",
+      "southern": "[ADD MESSAGE FOR DELEGATES IN THE SOUTHERN PROVINCE.]",
+      "western": "[ADD MESSAGE FOR DELEGATES IN THE WESTERN AREA.]"
+    },
+    "wingsTitle": "Working with every wing of the party",
+    "wingsIntro": "[ADD A SENTENCE ON HOW THE CANDIDATE WILL WORK WITH THE PARTY WINGS.]",
+    "wings": [
+      { "name": "[WOMEN'S WING NAME]", "body": "[ADD COMMITMENT TO THE WOMEN'S WING.]" },
+      { "name": "[YOUTH WING NAME]", "body": "[ADD COMMITMENT TO THE YOUTH WING.]" },
+      { "name": "[ELDERS' COUNCIL OR OTHER WING]", "body": "[ADD COMMITMENT.]" },
+      { "name": "[DIASPORA BRANCHES]", "body": "[ADD COMMITMENT TO DIASPORA BRANCHES.]" }
+    ],
+    "cta": {
+      "title": "Talk to the campaign",
+      "body": "Delegates and party executives can contact the campaign team directly.",
+      "button": { "label": "Contact the team", "href": "/contact" }
+    }
+  },
+
+  "campaign": {
+    "disclaimer": "Paid for by [CAMPAIGN COMMITTEE NAME], [CAMPAIGN COMMITTEE ADDRESS]. [ADD ANY LEGALLY REQUIRED WORDING.]",
+    "overview": {
+      "title": "The campaign",
+      "intro": "Everything you need to take part in the campaign in your district.",
+      "links": [
+        { "label": "Events", "href": "/campaign/events", "body": "Rallies, town halls and meetings near you." },
+        { "label": "Voter information", "href": "/campaign/voter-info", "body": "How to check your registration and what to do on polling day." },
+        { "label": "District coordinators", "href": "/campaign/volunteer-coordinators", "body": "Find the volunteer coordinator for your district." }
+      ]
+    },
+    "events": {
+      "title": "Events",
+      "intro": "Upcoming rallies and meetings. Times can change, so please confirm with your district coordinator.",
+      "items": [
+        { "id": "e1", "title": "[EVENT TITLE]", "date": "2026-12-05", "time": "[TIME]", "district": "Bo", "venue": "[VENUE]", "description": "[ADD SHORT DESCRIPTION]" },
+        { "id": "e2", "title": "[EVENT TITLE]", "date": "2026-12-08", "time": "[TIME]", "district": "Kenema", "venue": "[VENUE]", "description": "[ADD SHORT DESCRIPTION]" },
+        { "id": "e3", "title": "[EVENT TITLE]", "date": "2026-12-12", "time": "[TIME]", "district": "Western Area Urban", "venue": "[VENUE]", "description": "[ADD SHORT DESCRIPTION]" },
+        { "id": "e4", "title": "[EVENT TITLE]", "date": "2026-12-15", "time": "[TIME]", "district": "Port Loko", "venue": "[VENUE]", "description": "[ADD SHORT DESCRIPTION]" }
+      ]
+    },
+    "voterInfo": {
+      "title": "Voter information",
+      "intro": "Official election information comes from the Electoral Commission for Sierra Leone (ECSL). Always confirm details with the ECSL.",
+      "sections": [
+        { "title": "Check your registration", "body": ["[ADD THE OFFICIAL WAY TO CHECK VOTER REGISTRATION, CONFIRMED WITH THE ECSL.]", "[ADD OFFICIAL ECSL LINK OR SHORT CODE.]"] },
+        { "title": "What to bring on polling day", "body": ["[ADD OFFICIAL ID REQUIREMENTS, CONFIRMED WITH THE ECSL.]"] },
+        { "title": "Polling day", "body": ["[ADD DATE AND POLLING HOURS ONCE ANNOUNCED BY THE ECSL.]"] },
+        { "title": "Report a problem", "body": ["[ADD THE CAMPAIGN'S POLLING-DAY HOTLINE AND THE OFFICIAL ECSL CONTACT.]"] }
+      ]
+    },
+    "coordinators": {
+      "title": "District volunteer coordinators",
+      "intro": "Your coordinator can tell you about local events and how to help. [ONLY PUBLISH CONTACT DETAILS COORDINATORS HAVE AGREED TO SHARE.]",
+      "items": [
+        { "district": "Bo", "name": "[COORDINATOR NAME]", "contact": "[PUBLIC CONTACT]" },
+        { "district": "Kenema", "name": "[COORDINATOR NAME]", "contact": "[PUBLIC CONTACT]" },
+        { "district": "Western Area Urban", "name": "[COORDINATOR NAME]", "contact": "[PUBLIC CONTACT]" },
+        { "district": "Port Loko", "name": "[COORDINATOR NAME]", "contact": "[PUBLIC CONTACT]" }
+      ]
+    }
+  },
+
+  "privacy": {
+    "title": "Privacy policy",
+    "updated": "Last updated: [DATE]",
+    "intro": "This page explains what personal information the campaign collects through this website, why, and what your choices are. [HAVE THIS POLICY REVIEWED BY A LAWYER BEFORE LAUNCH.]",
+    "sections": [
+      {
+        "title": "What we collect",
+        "body": [
+          "There is no public sign-up form yet. [ADD THIS WHEN A SUPPORTER SIGN-UP IS BUILT.]",
+          "Contact form: your name, phone number, optional email address and your message.",
+          "We do not use advertising or tracking cookies. [UPDATE THIS IF ANALYTICS ARE ADDED.]"
+        ]
+      },
+      {
+        "title": "Why we collect it",
+        "body": [
+          "To send you campaign updates, organise volunteers in your district and reply to your messages.",
+          "We only use your details with your consent, which you give by ticking the consent box on each form."
+        ]
+      },
+      {
+        "title": "Who can see it",
+        "body": [
+          "Only authorised members of the campaign team. We do not sell or share your details with anyone else.",
+          "Our website is hosted by [HOSTING PROVIDER] and data is stored with [DATABASE PROVIDER]. [CONFIRM BEFORE LAUNCH.]"
+        ]
+      },
+      {
+        "title": "How long we keep it",
+        "body": ["[ADD RETENTION PERIOD, e.g. until the end of the election campaign, after which it is deleted.]"]
+      },
+      {
+        "title": "Your choices",
+        "body": [
+          "You can ask us to stop contacting you, or to see, correct or delete your details, at any time.",
+          "Email info@example.sl or call the campaign office. [REPLACE WITH REAL CONTACT.]"
+        ]
+      }
+    ]
+  },
+
+  "notFound": {
+    "title": "Page not found",
+    "body": "Sorry, we could not find that page. It may have moved, or it is not available at this stage of the campaign.",
+    "homeLink": { "label": "Go to the home page", "href": "/" }
+  }
+}
